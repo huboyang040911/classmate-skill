@@ -1,0 +1,20 @@
+# Generated classmate skills (user data, not committed)
+classmates/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Temp files
+/tmp/chat_*.txt
+
+# User data - not committed
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
